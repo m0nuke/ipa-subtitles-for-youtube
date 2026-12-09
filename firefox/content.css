@@ -1,0 +1,2 @@
+/* Hide legacy IPA overlays, including ones recreated by older installed builds. */
+#yt-american-ipa-overlay:not([data-ytipa-renderer="above115"]) { display: none !important; }
